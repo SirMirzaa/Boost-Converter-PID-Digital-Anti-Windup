@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "RP2040-ZERO")(type "Legacy")(uri "${KIPRJMOD}/../Library/RP2040-ZERO/RP2040-ZERO.lib")(options "")(descr "Waveshare RP2040-Zero"))
+)
