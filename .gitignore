@@ -26,3 +26,11 @@ build/
 .DS_Store
 Thumbs.db
 desktop.ini
+~*.lck
+*.bak
+*-bak
+*.uf2
+*.bin
+*.elf
+# Rahasia (WiFi, token)
+secrets.h
