@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ESP32-C3-SuperMini")(type "KiCad")(uri "${KIPRJMOD}/../Library/ESP32-C3-SuperMini/ESP32-C3-SuperMini.kicad_sym")(options "")(descr "ESP32-C3 Super Mini"))
+  (lib (name "DM-OLED096-636")(type "KiCad")(uri "${KIPRJMOD}/../Library/OLED/DM-OLED096-636.kicad_sym")(options "")(descr "SSD1306 0.96 inch OLED"))
+)
