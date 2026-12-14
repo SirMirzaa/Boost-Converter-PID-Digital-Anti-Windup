@@ -3344,7 +3344,7 @@
 	)
 	(text "BOOST CONVERTER PID DIGITAL + ANTI WINDUP"
 		(exclude_from_sim no)
-		(at 124.968 19.558 0)
+		(at 119.888 20.066 0)
 		(effects
 			(font
 				(face "Arial")

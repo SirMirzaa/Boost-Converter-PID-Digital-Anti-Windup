@@ -58,7 +58,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "courtyards_overlap|244897500|49155000|430ffbb6-38d7-4f40-bac6-944fa58f874f|58652df3-8121-4af5-abfa-269e0195e438",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
